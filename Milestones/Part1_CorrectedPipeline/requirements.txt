@@ -1,0 +1,16 @@
+# Tested with: python 3.13, torch 2.15, torchvision 0.29, scikit-learn 1.9, xgboost 3.4, pandas 3.0, numpy 2.5, scipy 1.18
+# Older versions also work: torch >= 2.0, torchvision >= 0.15, scikit-learn >= 1.2, xgboost >= 1.7, pandas >= 1.5
+# Install torch/torchvision matching your cluster's CUDA version first, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0
+torchvision>=0.15
+scikit-learn>=1.2
+xgboost>=1.7
+pandas>=1.5
+numpy>=1.23
+scipy>=1.9
+matplotlib>=3.6
+seaborn>=0.12
+joblib>=1.2
+jupyter
+nbconvert
