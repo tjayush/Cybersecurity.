@@ -1,0 +1,16 @@
+fine,raw,exact_duplicates_removed,label_conflicts_removed,kept
+BENIGN,2273097,408872,1243,1862982
+DoS-Hulk,231073,53042,5341,172690
+PortScan,158930,80757,76322,1851
+DDoS,128027,8,6,128013
+DoS-GoldenEye,10293,11,0,10282
+FTP-Patator,7938,2005,0,5933
+SSH-Patator,5897,2678,0,3219
+DoS-Slowloris,5796,422,2,5372
+DoS-Slowhttptest,5499,271,0,5228
+Bot,1966,363,202,1401
+WebAttack-BruteForce,1507,37,0,1470
+WebAttack-XSS,652,0,0,652
+Infiltration,36,0,0,36
+WebAttack-SQLi,21,0,0,21
+Heartbleed,11,0,0,11

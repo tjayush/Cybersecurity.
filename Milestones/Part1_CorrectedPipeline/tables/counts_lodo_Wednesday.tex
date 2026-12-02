@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Number of flows per split (lodo\_Wednesday).}
+\label{tab:counts_lodo_Wednesday}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+attack & train & val & test & flag \\
+\midrule
+BENIGN & 1271691 & 224416 & 366875 &  \\
+Bot & 1191 & 210 & 0 &  \\
+DDoS & 108811 & 19202 & 0 &  \\
+DoS-GoldenEye & 0 & 0 & 10282 &  \\
+DoS-Hulk & 0 & 0 & 172690 &  \\
+DoS-Slowhttptest & 0 & 0 & 5228 &  \\
+DoS-Slowloris & 0 & 0 & 5372 &  \\
+FTP-Patator & 5043 & 890 & 0 &  \\
+Heartbleed & 0 & 0 & 11 & $<$ 30 test samples \\
+Infiltration & 31 & 5 & 0 &  \\
+PortScan & 1573 & 278 & 0 &  \\
+SSH-Patator & 2736 & 483 & 0 &  \\
+WebAttack-BruteForce & 1250 & 220 & 0 &  \\
+WebAttack-SQLi & 18 & 3 & 0 &  \\
+WebAttack-XSS & 554 & 98 & 0 &  \\
+\bottomrule
+\end{tabular}}
+\end{table}

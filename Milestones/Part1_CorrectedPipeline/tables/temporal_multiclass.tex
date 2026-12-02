@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Within-day chronological split (70/15/15 per day and attack), 9 classes. Mean and standard deviation over 3 seeds.}
+\label{tab:temporal_mc}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+model & n\_seeds & Accuracy & Macro-F1 (all) & Macro-F1 (support >= 30) & Balanced acc. & Weighted F1 & False alarm rate & Attack detection rate \\
+\midrule
+Random Forest & 3 & 0.9680 $\pm$ 0.0000 & 0.7199 $\pm$ 0.0009 & 0.7231 $\pm$ 0.0012 & 0.7407 $\pm$ 0.0003 & 0.9696 $\pm$ 0.0001 & 0.0231 $\pm$ 0.0000 & 0.9379 $\pm$ 0.0009 \\
+XGBoost & 3 & 0.9784 $\pm$ 0.0024 & 0.7691 $\pm$ 0.0029 & 0.8269 $\pm$ 0.0068 & 0.8263 $\pm$ 0.0117 & 0.9801 $\pm$ 0.0023 & 0.0152 $\pm$ 0.0029 & 0.9673 $\pm$ 0.0034 \\
+MLP (tabular only) & 3 & 0.9722 $\pm$ 0.0066 & 0.7876 $\pm$ 0.0108 & 0.7821 $\pm$ 0.0103 & 0.9160 $\pm$ 0.0004 & 0.9737 $\pm$ 0.0064 & 0.0077 $\pm$ 0.0089 & 0.9017 $\pm$ 0.0026 \\
+SE-CNN (image only, clustered) & 3 & 0.9815 $\pm$ 0.0080 & 0.8324 $\pm$ 0.0150 & 0.8362 $\pm$ 0.0080 & 0.9200 $\pm$ 0.0123 & 0.9817 $\pm$ 0.0094 & 0.0016 $\pm$ 0.0005 & 0.9102 $\pm$ 0.0649 \\
+Fusion, coarse gate (baseline) & 3 & 0.9821 $\pm$ 0.0078 & 0.7900 $\pm$ 0.0535 & 0.7781 $\pm$ 0.0400 & 0.9022 $\pm$ 0.0299 & 0.9841 $\pm$ 0.0078 & 0.0036 $\pm$ 0.0012 & 0.9394 $\pm$ 0.0422 \\
+Fusion, fine-grained gate (proposed) & 3 & 0.9738 $\pm$ 0.0061 & 0.8230 $\pm$ 0.0411 & 0.8204 $\pm$ 0.0604 & 0.9011 $\pm$ 0.0224 & 0.9752 $\pm$ 0.0041 & 0.0110 $\pm$ 0.0159 & 0.9157 $\pm$ 0.0624 \\
+Stacked ensemble (all 6 models) [proposed, final] & 3 & 0.9919 $\pm$ 0.0011 & 0.8635 $\pm$ 0.0085 & 0.8602 $\pm$ 0.0110 & 0.9158 $\pm$ 0.0063 & 0.9931 $\pm$ 0.0006 & 0.0012 $\pm$ 0.0006 & 0.9756 $\pm$ 0.0032 \\
+\bottomrule
+\end{tabular}}
+\end{table}

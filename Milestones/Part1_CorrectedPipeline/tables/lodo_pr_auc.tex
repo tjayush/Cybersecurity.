@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Leave-one-day-out: PR-AUC on the held-out day. Mean and standard deviation over 3 seeds.}
+\label{tab:lodo_pr_auc}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+model & Tuesday & Wednesday & Thursday & Friday \\
+\midrule
+Random Forest & 0.086 $\pm$ 0.018 & 0.952 $\pm$ 0.003 & 0.593 $\pm$ 0.015 & 0.866 $\pm$ 0.018 \\
+XGBoost & 0.095 $\pm$ 0.018 & 0.954 $\pm$ 0.006 & 0.142 $\pm$ 0.004 & 0.889 $\pm$ 0.018 \\
+MLP (tabular only) & 0.050 $\pm$ 0.010 & 0.679 $\pm$ 0.050 & 0.041 $\pm$ 0.004 & 0.778 $\pm$ 0.082 \\
+SE-CNN (image only, clustered) & 0.030 $\pm$ 0.008 & 0.894 $\pm$ 0.043 & 0.052 $\pm$ 0.018 & 0.915 $\pm$ 0.063 \\
+Fusion, coarse gate (baseline) & 0.048 $\pm$ 0.008 & 0.846 $\pm$ 0.072 & 0.065 $\pm$ 0.038 & 0.887 $\pm$ 0.065 \\
+Fusion, fine-grained gate (proposed) & 0.039 $\pm$ 0.026 & 0.903 $\pm$ 0.007 & 0.060 $\pm$ 0.026 & 0.820 $\pm$ 0.060 \\
+Stacked ensemble (all 6 models) [proposed, final] & 0.068 $\pm$ 0.003 & 0.956 $\pm$ 0.004 & 0.147 $\pm$ 0.007 & 0.898 $\pm$ 0.019 \\
+\bottomrule
+\end{tabular}}
+\end{table}

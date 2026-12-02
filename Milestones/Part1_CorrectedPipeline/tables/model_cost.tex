@@ -1,0 +1,62 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Model size and training cost per protocol.}
+\label{tab:cost}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+protocol & model & params & best\_epoch & epochs\_run & train\_min \\
+\midrule
+temporal\_mc & Fusion, fine-grained gate (proposed) & 832029.0 & 7.33 & 17.33 & 5.06 \\
+temporal\_mc & Random Forest & nan & nan & nan & 3.35 \\
+temporal\_mc & XGBoost & nan & 47.67 & nan & 0.63 \\
+temporal\_mc & MLP (tabular only) & 60297.0 & 13.67 & 23.67 & 1.91 \\
+temporal\_mc & SE-CNN (image only, clustered) & 731293.0 & 6.67 & 16.67 & 3.64 \\
+temporal\_mc & Fusion, coarse gate (baseline) & 799199.0 & 6.33 & 16.33 & 4.71 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.18 \\
+crossday\_main & Random Forest & nan & nan & nan & 0.93 \\
+crossday\_main & XGBoost & nan & 0.0 & nan & 0.13 \\
+crossday\_main & MLP (tabular only) & 59330.0 & 1.33 & 11.33 & 0.56 \\
+crossday\_main & SE-CNN (image only, clustered) & 730838.0 & 11.33 & 21.33 & 3.07 \\
+crossday\_main & Fusion, coarse gate (baseline) & 798232.0 & 10.0 & 20.0 & 3.54 \\
+crossday\_main & Fusion, fine-grained gate (proposed) & 831062.0 & 16.0 & 26.0 & 4.49 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.15 \\
+lodo\_Tuesday & Random Forest & nan & nan & nan & 3.09 \\
+lodo\_Tuesday & XGBoost & nan & 120.67 & nan & 0.58 \\
+lodo\_Tuesday & MLP (tabular only) & 59842.0 & 14.67 & 24.67 & 2.16 \\
+lodo\_Tuesday & SE-CNN (image only, clustered) & 730838.0 & 4.67 & 14.67 & 4.94 \\
+lodo\_Tuesday & Fusion, coarse gate (baseline) & 798744.0 & 6.67 & 16.67 & 4.77 \\
+lodo\_Tuesday & Fusion, fine-grained gate (proposed) & 831574.0 & 3.33 & 13.33 & 3.81 \\
+lodo\_Tuesday & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.1 \\
+lodo\_Wednesday & Random Forest & nan & nan & nan & 2.82 \\
+lodo\_Wednesday & XGBoost & nan & 96.33 & nan & 0.13 \\
+lodo\_Wednesday & MLP (tabular only) & 59842.0 & 16.0 & 26.0 & 2.06 \\
+lodo\_Wednesday & SE-CNN (image only, clustered) & 730838.0 & 11.33 & 21.33 & 4.41 \\
+lodo\_Wednesday & Fusion, coarse gate (baseline) & 798744.0 & 10.0 & 20.0 & 5.22 \\
+lodo\_Wednesday & Fusion, fine-grained gate (proposed) & 831574.0 & 11.67 & 21.67 & 5.5 \\
+lodo\_Wednesday & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.11 \\
+lodo\_Thursday & Random Forest & nan & nan & nan & 4.13 \\
+lodo\_Thursday & XGBoost & nan & 101.0 & nan & 0.14 \\
+lodo\_Thursday & MLP (tabular only) & 59330.0 & 15.67 & 25.67 & 2.14 \\
+lodo\_Thursday & SE-CNN (image only, clustered) & 730838.0 & 6.67 & 16.67 & 3.86 \\
+lodo\_Thursday & Fusion, coarse gate (baseline) & 798232.0 & 5.67 & 15.67 & 4.62 \\
+lodo\_Thursday & Fusion, fine-grained gate (proposed) & 831062.0 & 6.0 & 16.0 & 4.69 \\
+lodo\_Thursday & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.09 \\
+lodo\_Friday & Random Forest & nan & nan & nan & 3.6 \\
+lodo\_Friday & XGBoost & nan & 120.33 & nan & 0.14 \\
+lodo\_Friday & MLP (tabular only) & 59842.0 & 22.33 & 32.33 & 2.52 \\
+lodo\_Friday & SE-CNN (image only, clustered) & 730838.0 & 13.33 & 23.33 & 4.89 \\
+lodo\_Friday & Fusion, coarse gate (baseline) & 798744.0 & 10.33 & 20.33 & 5.51 \\
+lodo\_Friday & Fusion, fine-grained gate (proposed) & 831574.0 & 14.33 & 24.33 & 6.52 \\
+lodo\_Friday & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.1 \\
+random\_mc & Random Forest & nan & nan & nan & 2.81 \\
+random\_mc & XGBoost & nan & 227.0 & nan & 0.54 \\
+random\_mc & MLP (tabular only) & 60297.0 & 16.0 & 26.0 & 2.16 \\
+random\_mc & SE-CNN (image only, clustered) & 731293.0 & 22.33 & 32.33 & 6.13 \\
+random\_mc & Fusion, coarse gate (baseline) & 799199.0 & 13.0 & 23.0 & 6.26 \\
+random\_mc & Fusion, fine-grained gate (proposed) & 832029.0 & 13.67 & 23.67 & 6.88 \\
+random\_mc & Stacked ensemble (all 6 models) [proposed, final] & nan & nan & nan & 0.33 \\
+\bottomrule
+\end{tabular}}
+\end{table}

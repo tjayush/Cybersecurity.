@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Number of flows per split (temporal\_mc).}
+\label{tab:counts_temporal_mc}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+attack & train & val & test & flag \\
+\midrule
+BENIGN & 1304088 & 279447 & 279447 &  \\
+Bot & 981 & 210 & 210 &  \\
+DDoS & 89609 & 19202 & 19202 &  \\
+DoS-GoldenEye & 7198 & 1542 & 1542 &  \\
+DoS-Hulk & 120882 & 25904 & 25904 &  \\
+DoS-Slowhttptest & 3660 & 784 & 784 &  \\
+DoS-Slowloris & 3760 & 806 & 806 &  \\
+FTP-Patator & 4153 & 890 & 890 &  \\
+Heartbleed & 7 & 2 & 2 & $<$ 30 test samples \\
+Infiltration & 26 & 5 & 5 & $<$ 30 test samples \\
+PortScan & 1295 & 278 & 278 &  \\
+SSH-Patator & 2253 & 483 & 483 &  \\
+WebAttack-BruteForce & 1030 & 220 & 220 &  \\
+WebAttack-SQLi & 15 & 3 & 3 & $<$ 30 test samples \\
+WebAttack-XSS & 456 & 98 & 98 &  \\
+\bottomrule
+\end{tabular}}
+\end{table}

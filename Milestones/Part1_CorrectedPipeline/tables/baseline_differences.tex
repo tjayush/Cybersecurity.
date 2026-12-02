@@ -1,0 +1,69 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Differences between models (same split and seed).}
+\label{tab:baseline_diff}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+protocol & comparison & metric & n\_seeds & mean\_diff & std\_diff & seeds\_first\_better \\
+\midrule
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  Fusion, coarse gate (baseline) & pr\_auc & 3 & -0.0262 & 0.0384 & 1 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  MLP (tabular only) & pr\_auc & 3 & -0.0255 & 0.0661 & 2 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  SE-CNN (image only, clustered) & pr\_auc & 3 & -0.0378 & 0.069 & 1 \\
+crossday\_main & Fusion, coarse gate (baseline)  minus  MLP (tabular only) & pr\_auc & 3 & 0.0007 & 0.0381 & 2 \\
+crossday\_main & Fusion, coarse gate (baseline)  minus  SE-CNN (image only, clustered) & pr\_auc & 3 & -0.0115 & 0.0336 & 1 \\
+crossday\_main & SE-CNN (image only, clustered)  minus  MLP (tabular only) & pr\_auc & 3 & 0.0122 & 0.0525 & 1 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  XGBoost & pr\_auc & 3 & -0.0369 & 0.0454 & 1 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  Random Forest & pr\_auc & 3 & -0.5471 & 0.0446 & 0 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  XGBoost & pr\_auc & 3 & 0.6072 & 0.1032 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  Random Forest & pr\_auc & 3 & 0.097 & 0.1052 & 2 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, fine-grained gate (proposed) & pr\_auc & 3 & 0.6441 & 0.1486 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, coarse gate (baseline) & pr\_auc & 3 & 0.6179 & 0.1158 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  MLP (tabular only) & pr\_auc & 3 & 0.6186 & 0.1261 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  SE-CNN (image only, clustered) & pr\_auc & 3 & 0.6064 & 0.0823 & 3 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  Fusion, coarse gate (baseline) & recall\_thrFPR1 & 3 & -0.0002 & 0.0004 & 0 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  MLP (tabular only) & recall\_thrFPR1 & 3 & 0.0037 & 0.0072 & 2 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  SE-CNN (image only, clustered) & recall\_thrFPR1 & 3 & 0.0012 & 0.009 & 1 \\
+crossday\_main & Fusion, coarse gate (baseline)  minus  MLP (tabular only) & recall\_thrFPR1 & 3 & 0.0039 & 0.0076 & 2 \\
+crossday\_main & Fusion, coarse gate (baseline)  minus  SE-CNN (image only, clustered) & recall\_thrFPR1 & 3 & 0.0014 & 0.0093 & 1 \\
+crossday\_main & SE-CNN (image only, clustered)  minus  MLP (tabular only) & recall\_thrFPR1 & 3 & 0.0025 & 0.0021 & 3 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  XGBoost & recall\_thrFPR1 & 3 & 0.0041 & 0.0078 & 1 \\
+crossday\_main & Fusion, fine-grained gate (proposed)  minus  Random Forest & recall\_thrFPR1 & 3 & -0.9951 & 0.0075 & 0 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  XGBoost & recall\_thrFPR1 & 3 & 0.655 & 0.0184 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  Random Forest & recall\_thrFPR1 & 3 & -0.3441 & 0.0186 & 0 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, fine-grained gate (proposed) & recall\_thrFPR1 & 3 & 0.651 & 0.026 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, coarse gate (baseline) & recall\_thrFPR1 & 3 & 0.6507 & 0.0263 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  MLP (tabular only) & recall\_thrFPR1 & 3 & 0.6547 & 0.0188 & 3 \\
+crossday\_main & Stacked ensemble (all 6 models) [proposed, final]  minus  SE-CNN (image only, clustered) & recall\_thrFPR1 & 3 & 0.6521 & 0.017 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  Fusion, coarse gate (baseline) & macro\_f1\_all & 3 & 0.0331 & 0.0201 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  MLP (tabular only) & macro\_f1\_all & 3 & 0.0354 & 0.0455 & 2 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  SE-CNN (image only, clustered) & macro\_f1\_all & 3 & -0.0094 & 0.0467 & 1 \\
+temporal\_mc & Fusion, coarse gate (baseline)  minus  MLP (tabular only) & macro\_f1\_all & 3 & 0.0024 & 0.0543 & 1 \\
+temporal\_mc & Fusion, coarse gate (baseline)  minus  SE-CNN (image only, clustered) & macro\_f1\_all & 3 & -0.0424 & 0.0628 & 1 \\
+temporal\_mc & SE-CNN (image only, clustered)  minus  MLP (tabular only) & macro\_f1\_all & 3 & 0.0448 & 0.025 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  XGBoost & macro\_f1\_all & 3 & 0.0539 & 0.0425 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  Random Forest & macro\_f1\_all & 3 & 0.1032 & 0.0415 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  XGBoost & macro\_f1\_all & 3 & 0.0944 & 0.0113 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  Random Forest & macro\_f1\_all & 3 & 0.1436 & 0.0094 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, fine-grained gate (proposed) & macro\_f1\_all & 3 & 0.0404 & 0.0401 & 2 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, coarse gate (baseline) & macro\_f1\_all & 3 & 0.0735 & 0.0496 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  MLP (tabular only) & macro\_f1\_all & 3 & 0.0758 & 0.0054 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  SE-CNN (image only, clustered) & macro\_f1\_all & 3 & 0.0311 & 0.0236 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  Fusion, coarse gate (baseline) & macro\_f1\_reliable & 3 & 0.0423 & 0.0233 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  MLP (tabular only) & macro\_f1\_reliable & 3 & 0.0383 & 0.0582 & 2 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  SE-CNN (image only, clustered) & macro\_f1\_reliable & 3 & -0.0158 & 0.0642 & 1 \\
+temporal\_mc & Fusion, coarse gate (baseline)  minus  MLP (tabular only) & macro\_f1\_reliable & 3 & -0.004 & 0.0406 & 1 \\
+temporal\_mc & Fusion, coarse gate (baseline)  minus  SE-CNN (image only, clustered) & macro\_f1\_reliable & 3 & -0.0581 & 0.0454 & 0 \\
+temporal\_mc & SE-CNN (image only, clustered)  minus  MLP (tabular only) & macro\_f1\_reliable & 3 & 0.0541 & 0.0069 & 3 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  XGBoost & macro\_f1\_reliable & 3 & -0.0066 & 0.0543 & 1 \\
+temporal\_mc & Fusion, fine-grained gate (proposed)  minus  Random Forest & macro\_f1\_reliable & 3 & 0.0972 & 0.0611 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  XGBoost & macro\_f1\_reliable & 3 & 0.0332 & 0.0136 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  Random Forest & macro\_f1\_reliable & 3 & 0.137 & 0.0121 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, fine-grained gate (proposed) & macro\_f1\_reliable & 3 & 0.0398 & 0.0581 & 2 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  Fusion, coarse gate (baseline) & macro\_f1\_reliable & 3 & 0.082 & 0.0357 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  MLP (tabular only) & macro\_f1\_reliable & 3 & 0.0781 & 0.0203 & 3 \\
+temporal\_mc & Stacked ensemble (all 6 models) [proposed, final]  minus  SE-CNN (image only, clustered) & macro\_f1\_reliable & 3 & 0.0239 & 0.0189 & 3 \\
+\bottomrule
+\end{tabular}}
+\end{table}

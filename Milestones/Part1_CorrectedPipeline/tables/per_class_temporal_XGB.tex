@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Per-class results of XGBoost on the chronological multiclass test split. Classes with fewer than 30 test samples are flagged.}
+\label{tab:perclass_XGB}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+class & support & flag & precision & recall & f1 & recall 95\% CI (seed 0) \\
+\midrule
+BENIGN & 279447 &  & 0.994 & 0.9848 & 0.9894 & [0.983, 0.984] \\
+DoS & 29036 &  & 0.9977 & 0.9086 & 0.9511 & [0.908, 0.914] \\
+DDoS & 19202 &  & 0.824 & 0.998 & 0.9025 & [0.998, 0.999] \\
+PortScan & 278 &  & 0.1419 & 0.693 & 0.2348 & [0.638, 0.745] \\
+BruteForce & 1373 &  & 0.9985 & 0.9604 & 0.9791 & [0.949, 0.970] \\
+WebAttack & 321 &  & 0.9255 & 0.9637 & 0.9435 & [0.936, 0.978] \\
+Bot & 210 &  & 0.7041 & 0.8952 & 0.7883 & [0.857, 0.938] \\
+Infiltration & 5 & support $<$ 30 & 0.419 & 0.5333 & 0.4667 & [0.118, 0.769] \\
+Heartbleed & 2 & support $<$ 30 & 1.0 & 0.5 & 0.6667 & [0.095, 0.905] \\
+\bottomrule
+\end{tabular}}
+\end{table}

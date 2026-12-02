@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Per-class results of Stacked ensemble (all 6 models) [proposed, final] on the chronological multiclass test split. Classes with fewer than 30 test samples are flagged.}
+\label{tab:perclass_Ensemble_Stack}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+class & support & flag & precision & recall & f1 & recall 95\% CI (seed 0) \\
+\midrule
+BENIGN & 279447 &  & 0.9956 & 0.9988 & 0.9972 & [0.999, 0.999] \\
+DoS & 29036 &  & 0.9949 & 0.9249 & 0.9586 & [0.932, 0.937] \\
+DDoS & 19202 &  & 0.999 & 0.997 & 0.998 & [0.996, 0.998] \\
+PortScan & 278 &  & 0.1611 & 0.7842 & 0.2657 & [0.694, 0.796] \\
+BruteForce & 1373 &  & 0.9995 & 0.9714 & 0.9852 & [0.961, 0.979] \\
+WebAttack & 321 &  & 0.978 & 0.9657 & 0.9718 & [0.940, 0.981] \\
+Bot & 210 &  & 0.7311 & 1.0 & 0.8446 & [0.982, 1.000] \\
+Infiltration & 5 & support $<$ 30 & 1.0 & 0.6 & 0.75 & [0.231, 0.882] \\
+Heartbleed & 2 & support $<$ 30 & 1.0 & 1.0 & 1.0 & [0.342, 1.000] \\
+\bottomrule
+\end{tabular}}
+\end{table}

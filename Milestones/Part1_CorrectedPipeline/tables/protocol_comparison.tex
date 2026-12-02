@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Effect of the evaluation protocol on the same models.}
+\label{tab:protocols}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+model & Random split macro-F1 & Chronological macro-F1 & Random split acc. & Chronological acc. & Cross-day PR-AUC & Cross-day TPR @ FPR 1\% \\
+\midrule
+Random Forest & 0.9636 & 0.7199 & 0.999 & 0.968 & 0.6965 & 1.0 \\
+XGBoost & 0.9596 & 0.7691 & 0.9993 & 0.9784 & 0.1863 & 0.0009 \\
+MLP (tabular only) & 0.8867 & 0.7876 & 0.996 & 0.9722 & 0.1749 & 0.0012 \\
+SE-CNN (image only, clustered) & 0.9299 & 0.8324 & 0.998 & 0.9815 & 0.1871 & 0.0038 \\
+Fusion, coarse gate (baseline) & 0.887 & 0.79 & 0.9975 & 0.9821 & 0.1756 & 0.0052 \\
+Fusion, fine-grained gate (proposed) & 0.9 & 0.823 & 0.9975 & 0.9738 & 0.1493 & 0.0049 \\
+Stacked ensemble (all 6 models) [proposed, final] & 0.9571 & 0.8635 & 0.9991 & 0.9919 & 0.7935 & 0.6559 \\
+\bottomrule
+\end{tabular}}
+\end{table}

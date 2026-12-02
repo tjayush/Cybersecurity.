@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{End-to-end inference speed per flow (preprocessing + forward pass), timed on the trained crossday\_main seed-0 models.}
+\label{tab:speed}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+model & flows & total\_s & us\_per\_flow & flows\_per\_sec \\
+\midrule
+Random Forest & 50000 & 0.812 & 16.2 & 61548 \\
+XGBoost & 50000 & 0.638 & 12.8 & 78341 \\
+MLP (tabular only) & 50000 & 0.808 & 16.2 & 61894 \\
+SE-CNN (image only, clustered) & 50000 & 1.83 & 36.6 & 27328 \\
+Fusion, coarse gate (baseline) & 50000 & 0.7 & 14.0 & 71417 \\
+Fusion, fine-grained gate (proposed) & 50000 & 0.69 & 13.8 & 72501 \\
+Stacked ensemble (all 6 models) [proposed, final] & 50000 & 2.219 & 44.4 & 22530 \\
+\bottomrule
+\end{tabular}}
+\end{table}

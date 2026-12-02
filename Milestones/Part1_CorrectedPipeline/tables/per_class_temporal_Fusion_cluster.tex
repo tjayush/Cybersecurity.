@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Per-class results of Fusion, coarse gate (baseline) on the chronological multiclass test split. Classes with fewer than 30 test samples are flagged.}
+\label{tab:perclass_Fusion_cluster}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+class & support & flag & precision & recall & f1 & recall 95\% CI (seed 0) \\
+\midrule
+BENIGN & 279447 &  & 0.9892 & 0.9964 & 0.9928 & [0.997, 0.998] \\
+DoS & 29036 &  & 0.9885 & 0.8379 & 0.9056 & [0.921, 0.927] \\
+DDoS & 19202 &  & 0.9983 & 0.9969 & 0.9976 & [0.996, 0.998] \\
+PortScan & 278 &  & 0.108 & 0.7974 & 0.1899 & [0.744, 0.838] \\
+BruteForce & 1373 &  & 0.9109 & 0.965 & 0.937 & [0.960, 0.978] \\
+WebAttack & 321 &  & 0.8155 & 0.9263 & 0.8603 & [0.909, 0.962] \\
+Bot & 210 &  & 0.4167 & 1.0 & 0.5635 & [0.982, 1.000] \\
+Infiltration & 5 & support $<$ 30 & 0.7556 & 0.6 & 0.663 & [0.376, 0.964] \\
+Heartbleed & 2 & support $<$ 30 & 1.0 & 1.0 & 1.0 & [0.342, 1.000] \\
+\bottomrule
+\end{tabular}}
+\end{table}

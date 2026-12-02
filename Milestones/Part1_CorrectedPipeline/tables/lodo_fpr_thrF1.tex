@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Leave-one-day-out: False alarm rate on the held-out day. Mean and standard deviation over 3 seeds.}
+\label{tab:lodo_fpr_thrF1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+model & Tuesday & Wednesday & Thursday & Friday \\
+\midrule
+Random Forest & 0.014 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.020 $\pm$ 0.001 & 0.036 $\pm$ 0.002 \\
+XGBoost & 0.001 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.017 $\pm$ 0.000 & 0.004 $\pm$ 0.002 \\
+MLP (tabular only) & 0.013 $\pm$ 0.007 & 0.000 $\pm$ 0.000 & 0.017 $\pm$ 0.002 & 0.002 $\pm$ 0.001 \\
+SE-CNN (image only, clustered) & 0.009 $\pm$ 0.005 & 0.000 $\pm$ 0.000 & 0.018 $\pm$ 0.001 & 0.001 $\pm$ 0.000 \\
+Fusion, coarse gate (baseline) & 0.005 $\pm$ 0.002 & 0.000 $\pm$ 0.000 & 0.019 $\pm$ 0.001 & 0.001 $\pm$ 0.000 \\
+Fusion, fine-grained gate (proposed) & 0.005 $\pm$ 0.002 & 0.000 $\pm$ 0.000 & 0.019 $\pm$ 0.001 & 0.001 $\pm$ 0.000 \\
+Stacked ensemble (all 6 models) [proposed, final] & 0.001 $\pm$ 0.000 & 0.000 $\pm$ 0.000 & 0.017 $\pm$ 0.000 & 0.001 $\pm$ 0.001 \\
+\bottomrule
+\end{tabular}}
+\end{table}

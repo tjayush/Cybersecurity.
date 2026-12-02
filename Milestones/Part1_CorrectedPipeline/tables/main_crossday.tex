@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Cross-day detection: trained on Monday and Tuesday, validated on the held-out Wednesday, tested on Thursday and Friday (benign vs attack). Thresholds chosen on validation. Mean and standard deviation over 3 seeds.}
+\label{tab:crossday}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+model & n\_seeds & ROC-AUC & PR-AUC & F1 & Precision & Recall (TPR) & False alarm rate & TPR @ val-FPR 1\% & Test FPR @ val-FPR 1\% \\
+\midrule
+Random Forest & 3 & 0.8258 $\pm$ 0.0030 & 0.6965 $\pm$ 0.0074 & 0.2856 $\pm$ 0.0000 & 0.1666 $\pm$ 0.0000 & 1.0000 $\pm$ 0.0000 & 1.0000 $\pm$ 0.0000 & 1.0000 $\pm$ 0.0000 & 1.0000 $\pm$ 0.0000 \\
+XGBoost & 3 & 0.5030 $\pm$ 0.0592 & 0.1863 $\pm$ 0.0088 & 0.3134 $\pm$ 0.0067 & 0.1859 $\pm$ 0.0047 & 0.9989 $\pm$ 0.0004 & 0.8749 $\pm$ 0.0272 & 0.0009 $\pm$ 0.0005 & 0.0217 $\pm$ 0.0218 \\
+MLP (tabular only) & 3 & 0.4802 $\pm$ 0.1243 & 0.1749 $\pm$ 0.0508 & 0.1815 $\pm$ 0.0280 & 0.1380 $\pm$ 0.0262 & 0.3558 $\pm$ 0.2570 & 0.4740 $\pm$ 0.3730 & 0.0012 $\pm$ 0.0006 & 0.0088 $\pm$ 0.0009 \\
+SE-CNN (image only, clustered) & 3 & 0.5119 $\pm$ 0.1363 & 0.1871 $\pm$ 0.0314 & 0.2309 $\pm$ 0.0802 & 0.2103 $\pm$ 0.0615 & 0.2585 $\pm$ 0.1094 & 0.1897 $\pm$ 0.0237 & 0.0038 $\pm$ 0.0022 & 0.0115 $\pm$ 0.0039 \\
+Fusion, coarse gate (baseline) & 3 & 0.4495 $\pm$ 0.0268 & 0.1756 $\pm$ 0.0131 & 0.2674 $\pm$ 0.0920 & 0.2102 $\pm$ 0.0678 & 0.3830 $\pm$ 0.1536 & 0.2905 $\pm$ 0.1087 & 0.0052 $\pm$ 0.0079 & 0.0084 $\pm$ 0.0007 \\
+Fusion, fine-grained gate (proposed) & 3 & 0.3702 $\pm$ 0.1232 & 0.1493 $\pm$ 0.0378 & 0.2046 $\pm$ 0.0500 & 0.1656 $\pm$ 0.0616 & 0.2999 $\pm$ 0.1122 & 0.3335 $\pm$ 0.1873 & 0.0049 $\pm$ 0.0075 & 0.0089 $\pm$ 0.0019 \\
+Stacked ensemble (all 6 models) [proposed, final] & 3 & 0.9001 $\pm$ 0.0927 & 0.7935 $\pm$ 0.1112 & 0.3139 $\pm$ 0.0239 & 0.1866 $\pm$ 0.0173 & 0.9931 $\pm$ 0.0061 & 0.8715 $\pm$ 0.0989 & 0.6559 $\pm$ 0.0186 & 0.0303 $\pm$ 0.0060 \\
+\bottomrule
+\end{tabular}}
+\end{table}

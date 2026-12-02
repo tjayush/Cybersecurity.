@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Detection rate of each attack on the unseen test days (threshold chosen on validation).}
+\label{tab:crossday_attack}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+attack & n test flows & Random Forest & XGBoost & MLP (tabular only) & SE-CNN (image only, clustered) & Fusion, coarse gate (baseline) & Fusion, fine-grained gate (proposed) & Stacked ensemble (all 6 models) [proposed, final] \\
+\midrule
+DDoS & 128013 & 1.0 & 1.0 & 0.343 & 0.248 & 0.371 & 0.282 & 1.0 \\
+PortScan & 1851 & 1.0 & 1.0 & 0.767 & 0.854 & 0.69 & 0.683 & 0.856 \\
+WebAttack-BruteForce & 1470 & 1.0 & 0.929 & 0.566 & 0.399 & 0.711 & 0.955 & 0.865 \\
+Bot & 1401 & 1.0 & 0.981 & 0.63 & 0.258 & 0.585 & 0.449 & 0.707 \\
+WebAttack-XSS & 652 & 1.0 & 0.973 & 0.596 & 0.363 & 0.675 & 0.99 & 0.956 \\
+Infiltration & 36 & 1.0 & 0.981 & 0.398 & 0.398 & 0.63 & 0.389 & 0.889 \\
+WebAttack-SQLi & 21 & 1.0 & 1.0 & 0.81 & 0.492 & 0.651 & 0.46 & 0.524 \\
+\bottomrule
+\end{tabular}}
+\end{table}

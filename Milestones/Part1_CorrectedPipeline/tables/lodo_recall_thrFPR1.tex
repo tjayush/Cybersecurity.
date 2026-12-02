@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Leave-one-day-out: TPR @ val-FPR 1\% on the held-out day. Mean and standard deviation over 3 seeds.}
+\label{tab:lodo_recall_thrFPR1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+model & Tuesday & Wednesday & Thursday & Friday \\
+\midrule
+Random Forest & 0.214 $\pm$ 0.000 & 0.880 $\pm$ 0.036 & 0.911 $\pm$ 0.003 & 0.738 $\pm$ 0.068 \\
+XGBoost & 0.117 $\pm$ 0.104 & 0.565 $\pm$ 0.092 & 0.899 $\pm$ 0.004 & 0.628 $\pm$ 0.002 \\
+MLP (tabular only) & 0.002 $\pm$ 0.000 & 0.347 $\pm$ 0.123 & 0.016 $\pm$ 0.002 & 0.276 $\pm$ 0.123 \\
+SE-CNN (image only, clustered) & 0.003 $\pm$ 0.002 & 0.569 $\pm$ 0.064 & 0.014 $\pm$ 0.001 & 0.564 $\pm$ 0.100 \\
+Fusion, coarse gate (baseline) & 0.072 $\pm$ 0.118 & 0.513 $\pm$ 0.066 & 0.293 $\pm$ 0.485 & 0.580 $\pm$ 0.058 \\
+Fusion, fine-grained gate (proposed) & 0.005 $\pm$ 0.003 & 0.542 $\pm$ 0.022 & 0.013 $\pm$ 0.008 & 0.344 $\pm$ 0.147 \\
+Stacked ensemble (all 6 models) [proposed, final] & 0.060 $\pm$ 0.074 & 0.628 $\pm$ 0.031 & 0.899 $\pm$ 0.009 & 0.627 $\pm$ 0.002 \\
+\bottomrule
+\end{tabular}}
+\end{table}

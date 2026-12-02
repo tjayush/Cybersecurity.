@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Per-class results of Fusion, fine-grained gate (proposed) on the chronological multiclass test split. Classes with fewer than 30 test samples are flagged.}
+\label{tab:perclass_Fusion_fgf}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+class & support & flag & precision & recall & f1 & recall 95\% CI (seed 0) \\
+\midrule
+BENIGN & 279447 &  & 0.985 & 0.989 & 0.9869 & [0.998, 0.999] \\
+DoS & 29036 &  & 0.9913 & 0.8159 & 0.8936 & [0.760, 0.770] \\
+DDoS & 19202 &  & 0.9034 & 0.9969 & 0.9423 & [0.996, 0.997] \\
+PortScan & 278 &  & 0.3467 & 0.7434 & 0.3632 & [0.575, 0.688] \\
+BruteForce & 1373 &  & 0.9476 & 0.9672 & 0.9573 & [0.953, 0.973] \\
+WebAttack & 321 &  & 0.9076 & 0.9304 & 0.9165 & [0.888, 0.947] \\
+Bot & 210 &  & 0.5234 & 1.0 & 0.683 & [0.982, 1.000] \\
+Infiltration & 5 & support $<$ 30 & 0.6722 & 0.6667 & 0.6646 & [0.231, 0.882] \\
+Heartbleed & 2 & support $<$ 30 & 1.0 & 1.0 & 1.0 & [0.342, 1.000] \\
+\bottomrule
+\end{tabular}}
+\end{table}
